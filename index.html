@@ -1,0 +1,928 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>RTU PASIG CAMPUS CONCERT</title>
+    <meta name="description" content="Join the RTU Pasig Campus Concert on December 18, 2026.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Excel export library -->
+    <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
+
+    <script type="module" src="script.js"></script>
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header class="header">
+        <nav class="navbar container">
+            <a href="#home" class="brand">
+                <img src="assets/images/university-logo.jpg"
+                     alt="RTU Logo"
+                     onerror="this.style.display='none'">
+                <span>RTU <strong>PASIG</strong></span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle"
+                    aria-label="Toggle navigation">☰</button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">HOME</a></li>
+                <li><a href="#about">ABOUT</a></li>
+                <li><a href="#artists">ARTISTS</a></li>
+                <li><a href="#activities">ACTIVITIES</a></li>
+                <li><a href="#schedule">SCHEDULE</a></li>
+                <li><a href="#registration">REGISTRATION</a></li>
+                <li><a href="#contact">CONTACT</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- HOME -->
+        <section class="hero" id="home"
+            style="background-image: url('assets/images/rtu-campus-1.jpg');">
+
+            <div class="hero-overlay"></div>
+
+            <div class="hero-content container">
+                <p class="eyebrow">RIZAL TECHNOLOGICAL UNIVERSITY PRESENTS</p>
+
+                <h1>RTU PASIG<br><span>CAMPUS CONCERT!</span></h1>
+
+                <p class="hero-subtitle">
+                    Ready to meet our invited guest?
+                </p>
+
+                <div class="event-details">
+                    <div>
+                        <span class="detail-label">DATE</span>
+                        <strong>DECEMBER 18, 2026</strong>
+                    </div>
+
+                    <div>
+                        <span class="detail-label">TIME</span>
+                        <strong>10:00 AM – 5:00 PM</strong>
+                    </div>
+                </div>
+
+                <div class="hero-buttons">
+                    <a href="#registration" class="btn btn-gold">REGISTER NOW</a>
+                    <a href="#about" class="btn btn-outline">SCROLL DOWN ↓</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- COUNTDOWN -->
+        <section class="countdown-section">
+            <div class="container countdown-content">
+                <div>
+                    <p class="eyebrow">THE EXCITEMENT IS COMING</p>
+                    <h2>COUNTDOWN TO THE CONCERT</h2>
+                </div>
+
+                <div class="countdown" id="countdown">
+                    <div class="count-box">
+                        <strong id="days">00</strong>
+                        <span>DAYS</span>
+                    </div>
+
+                    <div class="count-box">
+                        <strong id="hours">00</strong>
+                        <span>HOURS</span>
+                    </div>
+
+                    <div class="count-box">
+                        <strong id="minutes">00</strong>
+                        <span>MINUTES</span>
+                    </div>
+
+                    <div class="count-box">
+                        <strong id="seconds">00</strong>
+                        <span>SECONDS</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT -->
+        <section class="section about-section" id="about">
+            <div class="container about-grid">
+
+                <div class="about-image image-frame">
+                    <img src="assets/images/rtu-campus-2.png"
+                         alt="Rizal Technological University campus">
+                    <div class="image-placeholder">RTU CAMPUS</div>
+                </div>
+
+                <div class="about-content">
+                    <p class="eyebrow">GET TO KNOW THE EVENT</p>
+                    <h2>CAMPUS <span>CONCERT!</span></h2>
+
+                    <p>
+                        The RTU Campus Concert is an exciting university event
+                        that brings students together through music, entertainment,
+                        and shared experiences. It provides an opportunity for
+                        students to take a break from their academic responsibilities,
+                        enjoy live performances, and connect with fellow RTU students.
+                        More than just a concert, this event celebrates student life,
+                        creativity, and unity within the university community.
+                        Everyone is invited to enjoy a memorable day filled with
+                        music, energy, and fun!
+                    </p>
+
+                    <a href="#activities" class="btn btn-gold">LEARN MORE</a>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ARTISTS -->
+        <section class="section artists-section" id="artists">
+            <div class="container">
+
+                <div class="text-center section-heading">
+                    <p class="eyebrow">MUSIC • ENTERTAINMENT • MEMORIES</p>
+                    <h2>MEET OUR <span>GUEST ARTISTS</span></h2>
+
+                    <p class="section-description">
+                        Get ready to experience exciting performances from
+                        our invited guest artists. Join us as we welcome
+                        CORTIST, LNGSHOT, and BINI to the RTU Pasig Campus Concert!
+                    </p>
+                </div>
+
+                <div class="artist-grid">
+
+                    <!-- CORTIST -->
+                    <article class="artist-card">
+                        <div class="artist-photo image-frame">
+                            <img src="assets/images/cortist-photo.jpg"
+                                 alt="CORTIST artist photo">
+                        </div>
+
+                        <div class="artist-info">
+                            <img class="artist-logo"
+                                 src="assets/images/cortist-logo.jpg"
+                                 alt="CORTIST logo">
+
+                            <h3>CORTIST</h3>
+                            <p>Get ready for an exciting guest performance!</p>
+                        </div>
+                    </article>
+
+                    <!-- LNGSHOT -->
+                    <article class="artist-card">
+                        <div class="artist-photo image-frame">
+                            <img src="assets/images/lngshot-photo.jpg"
+                                 alt="LNGSHOT artist photo">
+                        </div>
+
+                        <div class="artist-info">
+                            <img class="artist-logo"
+                                 src="assets/images/lngshot-logo.jpg"
+                                 alt="LNGSHOT logo">
+
+                            <h3>LNGSHOT</h3>
+                            <p>Prepare for an unforgettable musical experience!</p>
+                        </div>
+                    </article>
+
+                    <!-- BINI -->
+                    <article class="artist-card">
+                        <div class="artist-photo image-frame">
+                            <img src="assets/images/bini-photo.jpg"
+                                 alt="BINI artist photo">
+                        </div>
+
+                        <div class="artist-info">
+                            <img class="artist-logo"
+                                 src="assets/images/bini-logo.jpg"
+                                 alt="BINI logo">
+
+                            <h3>BINI</h3>
+                            <p>Celebrate music, energy, and unforgettable moments!</p>
+                        </div>
+                    </article>
+
+                </div>
+
+                <p class="closing-line text-center">
+                    Join us and be part of a celebration filled with music,
+                    excitement, and unforgettable campus memories!
+                </p>
+
+            </div>
+        </section>
+
+        <!-- ACTIVITIES -->
+        <section class="section activities-section" id="activities">
+            <div class="container">
+
+                <div class="text-center section-heading">
+                    <p class="eyebrow">WHAT TO EXPECT</p>
+                    <h2>EVENT <span>ACTIVITIES</span></h2>
+
+                    <p class="section-description">
+                        Explore the exciting activities prepared for the RTU community.
+                    </p>
+                </div>
+
+                <div class="activity-grid">
+
+                    <!-- DANCE COMPETITION -->
+                    <article class="activity-card">
+
+                        <div class="activity-gallery">
+                            <div class="activity-image image-frame">
+                                <img src="assets/images/dance-1.jpg"
+                                     alt="Dance competition photo 1">
+                            </div>
+
+                            <div class="activity-image image-frame">
+                                <img src="assets/images/dance-2.jpg"
+                                     alt="Dance competition photo 2">
+                            </div>
+
+                            <div class="activity-image image-frame">
+                                <img src="assets/images/dance-3.jpg"
+                                     alt="Dance competition photo 3">
+                            </div>
+                        </div>
+
+                        <div class="activity-info">
+                            <span class="activity-number">01</span>
+                            <h3>DANCE COMPETITION</h3>
+
+                            <p>
+                                The Dance Competition is an exciting event where
+                                students showcase their dancing skills, creativity,
+                                and teamwork. Different groups will compete through
+                                energetic performances, entertaining choreography,
+                                and impressive dance routines. It aims to promote
+                                student talent, confidence, and school spirit.
+                            </p>
+                        </div>
+
+                    </article>
+
+                    <!-- SPECIAL BOOTH -->
+                    <article class="activity-card">
+
+                        <div class="activity-gallery">
+                            <div class="activity-image image-frame">
+                                <img src="assets/images/booth-1.jpg"
+                                     alt="Special booth photo 1">
+                            </div>
+
+                            <div class="activity-image image-frame">
+                                <img src="assets/images/booth-2.jpg"
+                                     alt="Special booth photo 2">
+                            </div>
+
+                            <div class="activity-image image-frame">
+                                <img src="assets/images/booth-3.jpg"
+                                     alt="Special booth photo 3">
+                            </div>
+                        </div>
+
+                        <div class="activity-info">
+                            <span class="activity-number">02</span>
+                            <h3>SPECIAL BOOTH</h3>
+
+                            <p>
+                                The Booths section provides students and visitors
+                                with different spaces to explore during the concert.
+                                Various booths will offer delicious food, refreshing
+                                drinks, merchandise, and fun activities. It gives
+                                attendees an opportunity to relax, socialize with
+                                friends, and enjoy more experiences outside the
+                                main performances.
+                            </p>
+                        </div>
+
+                    </article>
+
+                    <!-- AUDIENCE GAMES -->
+                    <article class="activity-card">
+
+                        <div class="activity-gallery">
+                            <div class="activity-image image-frame">
+                                <img src="assets/images/games-1.jpg"
+                                     alt="Audience games photo 1">
+                            </div>
+
+                            <div class="activity-image image-frame">
+                                <img src="assets/images/games-2.jpg"
+                                     alt="Audience games photo 2">
+                            </div>
+
+                            <div class="activity-image image-frame">
+                                <img src="assets/images/games-3.jpg"
+                                     alt="Audience games photo 3">
+                            </div>
+                        </div>
+
+                        <div class="activity-info">
+                            <span class="activity-number">03</span>
+                            <h3>AUDIENCE GAMES</h3>
+
+                            <p>
+                                Audience Games bring fun and excitement to the
+                                concert by allowing students and attendees to
+                                participate in interactive games and challenges.
+                                Participants can test their knowledge through
+                                music trivia, join fun activities, and win exciting
+                                prizes while enjoying the event.
+                            </p>
+                        </div>
+
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- SCHEDULE -->
+        <section class="section schedule-section" id="schedule">
+            <div class="container">
+
+                <div class="text-center section-heading">
+                    <p class="eyebrow">PLAN YOUR DAY</p>
+                    <h2>EVENT <span>SCHEDULE</span></h2>
+
+                    <p class="section-description">
+                        Take a look at the program and activities prepared
+                        for the RTU Pasig Campus Concert.
+                    </p>
+                </div>
+
+                <div class="schedule-table-wrapper">
+                    <table class="schedule-table">
+                        <thead>
+                            <tr>
+                                <th>TIME</th>
+                                <th>ACTIVITY</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <td>8:00 – 8:30 AM</td>
+                                <td>Registration</td>
+                            </tr>
+
+                            <tr>
+                                <td>8:30 – 9:00 AM</td>
+                                <td>Opening Program</td>
+                            </tr>
+
+                            <tr>
+                                <td>9:00 – 10:00 AM</td>
+                                <td>Welcome Performance</td>
+                            </tr>
+
+                            <tr>
+                                <td>10:00 AM – 12:00 PM</td>
+                                <td>Special Guest Performance</td>
+                            </tr>
+
+                            <tr>
+                                <td>12:00 – 1:00 PM</td>
+                                <td>Lunch Break</td>
+                            </tr>
+
+                            <tr>
+                                <td>1:00 – 4:30 PM</td>
+                                <td>Live Artist Performances</td>
+                            </tr>
+
+                            <tr>
+                                <td>4:30 – 5:00 PM</td>
+                                <td>Closing Remarks</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- REGISTRATION -->
+        <section class="section registration-section" id="registration">
+            <div class="container registration-grid">
+
+                <div class="registration-intro">
+                    <p class="eyebrow">BE PART OF THE EXPERIENCE</p>
+                    <h2>REGISTER <span>NOW!</span></h2>
+
+                    <p>
+                        Secure your participation in the RTU Pasig Campus Concert.
+                        Complete all required information using your official
+                        student details.
+                    </p>
+
+                    <div class="registration-note">
+                        <strong>IMPORTANT</strong>
+
+                        <p>
+                            Use your correct Student ID and matching RTU institutional
+                            email address. Duplicate registrations are not allowed.
+                        </p>
+                    </div>
+                </div>
+
+                <form id="registrationForm" class="form-card">
+                    <h3>STUDENT REGISTRATION</h3>
+                    <p class="form-subtitle">All fields are required.</p>
+
+                    <label for="fullName">Full Name</label>
+                    <input
+                        type="text"
+                        id="fullName"
+                        maxlength="100"
+                        required
+                    >
+
+                    <label for="studentId">Student Number / ID</label>
+                    <input
+                        type="text"
+                        id="studentId"
+                        maxlength="11"
+                        pattern="[2-9][0-9]{3}-[0-9]{6}"
+                        title="Format: YYYY-000000. Year must be 2000 or later."
+                        required
+                    >
+
+                    <label for="studentEmail">Institutional Email Address</label>
+                    <input
+                        type="email"
+                        id="studentEmail"
+                        required
+                    >
+
+                    <label for="department">Course Program</label>
+                    <select id="department" required>
+                        <option value="">Select your course program</option>
+
+                        <optgroup label="College of Engineering and Architecture">
+                            <option value="Bachelor of Science in Mechanical Engineering">Bachelor of Science in Mechanical Engineering</option>
+                            <option value="Bachelor of Science in Civil Engineering">Bachelor of Science in Civil Engineering</option>
+                            <option value="Bachelor of Science in Electrical Engineering">Bachelor of Science in Electrical Engineering</option>
+                            <option value="Bachelor of Science in Electronics Engineering">Bachelor of Science in Electronics Engineering</option>
+                            <option value="Bachelor of Science in Computer Engineering">Bachelor of Science in Computer Engineering</option>
+                            <option value="Bachelor of Science in Industrial Engineering (Boni Campus)">Bachelor of Science in Industrial Engineering (Boni Campus)</option>
+                            <option value="Bachelor of Science in Instrumentation and Control Engineering (Boni Campus)">Bachelor of Science in Instrumentation and Control Engineering (Boni Campus)</option>
+                            <option value="Bachelor of Science in Mechatronics">Bachelor of Science in Mechatronics</option>
+                        </optgroup>
+
+                        <optgroup label="Institute of Computer Studies">
+                            <option value="Bachelor of Science in Information Technology (Pasig Campus)">Bachelor of Science in Information Technology (Pasig Campus)</option>
+                        </optgroup>
+
+                        <optgroup label="Institute of Architecture">
+                            <option value="Bachelor of Science in Architecture">Bachelor of Science in Architecture</option>
+                        </optgroup>
+
+                        <optgroup label="College of Business, Entrepreneurship and Accountancy">
+                            <option value="Bachelor of Science in Accountancy">Bachelor of Science in Accountancy</option>
+                            <option value="Bachelor of Science in Entrepreneurship">Bachelor of Science in Entrepreneurship</option>
+                            <option value="Bachelor of Science in Office Administration">Bachelor of Science in Office Administration</option>
+                            <option value="Bachelor of Science in Business Administration major in Operations Management">Bachelor of Science in Business Administration major in Operations Management</option>
+                            <option value="Bachelor of Science in Business Administration major in Marketing Management">Bachelor of Science in Business Administration major in Marketing Management</option>
+                            <option value="Bachelor of Science in Business Administration major in Financial Management">Bachelor of Science in Business Administration major in Financial Management</option>
+                            <option value="Bachelor of Science in Business Administration major in Human Resource Management">Bachelor of Science in Business Administration major in Human Resource Management</option>
+                        </optgroup>
+
+                        <optgroup label="College of Education">
+                            <option value="Bachelor of Secondary Education major in English">Bachelor of Secondary Education major in English</option>
+                            <option value="Bachelor of Secondary Education major in Math">Bachelor of Secondary Education major in Math</option>
+                            <option value="Bachelor of Secondary Education major in Science (Boni Campus)">Bachelor of Secondary Education major in Science (Boni Campus)</option>
+                            <option value="Bachelor of Secondary Education major in Social Studies">Bachelor of Secondary Education major in Social Studies</option>
+                            <option value="Bachelor of Secondary Education major in Filipino">Bachelor of Secondary Education major in Filipino</option>
+                            <option value="Bachelor of Technical-Vocational Teacher Education major in Animation">Bachelor of Technical-Vocational Teacher Education major in Animation</option>
+                            <option value="Bachelor of Technical-Vocational Teacher Education major in Computer Hardware Servicing">Bachelor of Technical-Vocational Teacher Education major in Computer Hardware Servicing</option>
+                            <option value="Bachelor of Technical-Vocational Teacher Education major in Visual Graphic Design">Bachelor of Technical-Vocational Teacher Education major in Visual Graphic Design</option>
+                            <option value="Bachelor of Technical-Vocational Teacher Education major in Garments Fashion and Design">Bachelor of Technical-Vocational Teacher Education major in Garments Fashion and Design</option>
+                            <option value="Bachelor of Technical-Vocational Teacher Education major in Electronics Technology">Bachelor of Technical-Vocational Teacher Education major in Electronics Technology</option>
+                            <option value="Bachelor of Technical-Vocational Teacher Education major in Welding and Fabrications Technology">Bachelor of Technical-Vocational Teacher Education major in Welding and Fabrications Technology</option>
+                        </optgroup>
+
+                        <optgroup label="College of Arts and Sciences">
+                            <option value="Bachelor of Science in Psychology">Bachelor of Science in Psychology</option>
+                            <option value="Bachelor of Arts in Political Science">Bachelor of Arts in Political Science</option>
+                            <option value="Bachelor of Science in Statistics (Boni Campus)">Bachelor of Science in Statistics (Boni Campus)</option>
+                            <option value="Bachelor of Science in Biology (Boni Campus)">Bachelor of Science in Biology (Boni Campus)</option>
+                            <option value="Bachelor of Science in Astronomy">Bachelor of Science in Astronomy</option>
+                        </optgroup>
+
+                        <optgroup label="Institute of Human Kinetics">
+                            <option value="Bachelor of Science in Physical Education (Boni Campus)">Bachelor of Science in Physical Education (Boni Campus)</option>
+                        </optgroup>
+                    </select>
+
+                    <button
+                        type="submit"
+                        class="btn btn-gold btn-full"
+                        id="registerButton"
+                    >
+                        SUBMIT REGISTRATION
+                    </button>
+
+                    <p
+                        id="registrationMessage"
+                        class="form-message"
+                        role="status"
+                    ></p>
+                </form>
+
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section class="section contact-section" id="contact">
+            <div class="container">
+
+                <div class="text-center section-heading">
+                    <p class="eyebrow">WE'D LOVE TO HEAR FROM YOU</p>
+                    <h2>GET IN <span>TOUCH</span></h2>
+                </div>
+
+                <div class="contact-grid">
+
+                    <div class="contact-info">
+
+                        <div class="contact-item">
+                            <span class="contact-icon">✉</span>
+                            <div>
+                                <h3>EMAIL ADDRESS</h3>
+                                <p>
+                                    <a href="mailto:2000-000001@rtu.edu.ph">
+                                        2000-000001@rtu.edu.ph
+                                    </a>
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <span class="contact-icon">⌖</span>
+                            <div>
+                                <h3>UNIVERSITY</h3>
+                                <p>Rizal Technological University</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <span class="contact-icon">☎</span>
+                            <div>
+                                <h3>PHONE NUMBER</h3>
+                                <p>(+63) 0922 7898 856</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <span class="contact-icon">⌖</span>
+                            <div>
+                                <h3>EVENT VENUE</h3>
+                                <p>
+                                    Eusebio Avenue, Barangay Maybunga,
+                                    Pasig City, Metro Manila, Philippines, 1607.
+                                </p>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <form id="contactForm" class="form-card">
+                        <h3>SEND US A MESSAGE</h3>
+
+                        <label for="contactName">Full Name *</label>
+                        <input
+                            type="text"
+                            id="contactName"
+                            required
+                        >
+
+                        <label for="contactEmail">Email Address *</label>
+                        <input
+                            type="email"
+                            id="contactEmail"
+                            required
+                        >
+
+                        <label for="contactMessage">Message *</label>
+                        <textarea
+                            id="contactMessage"
+                            rows="5"
+                            required
+                        ></textarea>
+
+                        <button type="submit" class="btn btn-gold btn-full">
+                            SEND MESSAGE
+                        </button>
+
+                        <p
+                            id="contactFeedback"
+                            class="form-message"
+                            role="status"
+                        ></p>
+                    </form>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ADMINISTRATOR -->
+        <section class="section admin-section" id="admin">
+            <div class="container">
+
+                <div class="text-center section-heading">
+                    <p class="eyebrow">AUTHORIZED PERSONNEL ONLY</p>
+                    <h2>ADMIN <span>PORTAL</span></h2>
+                </div>
+
+                <!-- ADMIN LOGIN -->
+                <div id="adminLoginPanel" class="form-card admin-login">
+                    <h3>ADMINISTRATOR LOGIN</h3>
+
+                    <form id="adminLoginForm">
+
+                        <label for="adminEmail">Admin Email</label>
+                        <input
+                            type="email"
+                            id="adminEmail"
+                            required
+                        >
+
+                        <label for="adminPassword">Password</label>
+                        <input
+                            type="password"
+                            id="adminPassword"
+                            required
+                        >
+
+                        <button type="submit" class="btn btn-gold btn-full">
+                            LOGIN
+                        </button>
+
+                        <p
+                            id="adminLoginMessage"
+                            class="form-message"
+                            role="status"
+                        ></p>
+
+                    </form>
+                </div>
+
+                <!-- ADMIN DASHBOARD -->
+                <div id="adminDashboard" class="dashboard" hidden>
+
+                    <div class="dashboard-top">
+                        <div>
+                            <h3>Participant Management</h3>
+                            <p>Manage RTU Campus Concert registrations.</p>
+                        </div>
+
+                        <button id="logoutButton" class="btn btn-outline">
+                            LOG OUT
+                        </button>
+                    </div>
+
+                    <!-- PARTICIPANT COUNT -->
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <span>TOTAL PARTICIPANTS</span>
+                            <strong id="totalParticipants">0</strong>
+                        </div>
+                    </div>
+
+                    <!-- SEARCH AND FILTER -->
+                    <div class="dashboard-controls">
+
+                        <div>
+                            <label for="participantSearch">
+                                Search by Student ID
+                            </label>
+
+                            <input
+                                type="text"
+                                id="participantSearch"
+                            >
+                        </div>
+
+                        <div>
+                            <label for="departmentFilter">
+                                Filter by Course Program
+                            </label>
+
+                            <select id="departmentFilter">
+                                <option value="">All Course Programs</option>
+                            </select>
+                        </div>
+
+                    </div>
+
+                    <!-- EXPORT BUTTONS -->
+                    <div class="export-buttons">
+
+                        <button id="exportCsvButton" class="btn btn-gold">
+                            EXPORT CSV
+                        </button>
+
+                        <button id="exportExcelButton" class="btn btn-outline">
+                            EXPORT EXCEL
+                        </button>
+
+                        <button id="refreshButton" class="btn btn-outline">
+                            REFRESH
+                        </button>
+
+                    </div>
+
+                    <p
+                        id="dashboardMessage"
+                        class="form-message"
+                        role="status"
+                    ></p>
+
+                    <!-- PARTICIPANT TABLE -->
+                    <div class="table-responsive">
+                        <table class="participant-table">
+
+                            <thead>
+                                <tr>
+                                    <th>STUDENT ID</th>
+                                    <th>FULL NAME</th>
+                                    <th>EMAIL</th>
+                                    <th>COURSE PROGRAM</th>
+                                    <th>ACTIONS</th>
+                                </tr>
+                            </thead>
+
+                            <tbody id="participantTableBody">
+                                <tr>
+                                    <td colspan="5">
+                                        No participant records loaded.
+                                    </td>
+                                </tr>
+                            </tbody>
+
+                        </table>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- PARTICIPANT DETAILS / EDIT MODAL -->
+    <div class="modal" id="participantModal" hidden>
+
+        <div class="modal-card">
+
+            <button
+                type="button"
+                class="modal-close"
+                id="closeModal"
+                aria-label="Close modal"
+            >
+                ×
+            </button>
+
+            <h3 id="modalTitle">Participant Details</h3>
+
+            <div id="participantDetails"></div>
+
+            <!-- EDIT PARTICIPANT FORM -->
+            <form id="editParticipantForm" hidden>
+
+                <label for="editFullName">Full Name</label>
+                <input
+                    type="text"
+                    id="editFullName"
+                    required
+                    maxlength="100"
+                >
+
+                <label for="editStudentId">Student ID</label>
+                <input
+                    type="text"
+                    id="editStudentId"
+                    readonly
+                >
+
+                <label for="editEmail">Institutional Email</label>
+                <input
+                    type="email"
+                    id="editEmail"
+                    readonly
+                >
+
+                <label for="editDepartment">Course Program</label>
+                <select id="editDepartment" required>
+                    <option value="">Select your course program</option>
+
+                    <optgroup label="College of Engineering and Architecture">
+                        <option value="Bachelor of Science in Mechanical Engineering">Bachelor of Science in Mechanical Engineering</option>
+                        <option value="Bachelor of Science in Civil Engineering">Bachelor of Science in Civil Engineering</option>
+                        <option value="Bachelor of Science in Electrical Engineering">Bachelor of Science in Electrical Engineering</option>
+                        <option value="Bachelor of Science in Electronics Engineering">Bachelor of Science in Electronics Engineering</option>
+                        <option value="Bachelor of Science in Computer Engineering">Bachelor of Science in Computer Engineering</option>
+                        <option value="Bachelor of Science in Industrial Engineering (Boni Campus)">Bachelor of Science in Industrial Engineering (Boni Campus)</option>
+                        <option value="Bachelor of Science in Instrumentation and Control Engineering (Boni Campus)">Bachelor of Science in Instrumentation and Control Engineering (Boni Campus)</option>
+                        <option value="Bachelor of Science in Mechatronics">Bachelor of Science in Mechatronics</option>
+                    </optgroup>
+
+                    <optgroup label="Institute of Computer Studies">
+                        <option value="Bachelor of Science in Information Technology (Pasig Campus)">Bachelor of Science in Information Technology (Pasig Campus)</option>
+                    </optgroup>
+
+                    <optgroup label="Institute of Architecture">
+                        <option value="Bachelor of Science in Architecture">Bachelor of Science in Architecture</option>
+                    </optgroup>
+
+                    <optgroup label="College of Business, Entrepreneurship and Accountancy">
+                        <option value="Bachelor of Science in Accountancy">Bachelor of Science in Accountancy</option>
+                        <option value="Bachelor of Science in Entrepreneurship">Bachelor of Science in Entrepreneurship</option>
+                        <option value="Bachelor of Science in Office Administration">Bachelor of Science in Office Administration</option>
+                        <option value="Bachelor of Science in Business Administration major in Operations Management">Bachelor of Science in Business Administration major in Operations Management</option>
+                        <option value="Bachelor of Science in Business Administration major in Marketing Management">Bachelor of Science in Business Administration major in Marketing Management</option>
+                        <option value="Bachelor of Science in Business Administration major in Financial Management">Bachelor of Science in Business Administration major in Financial Management</option>
+                        <option value="Bachelor of Science in Business Administration major in Human Resource Management">Bachelor of Science in Business Administration major in Human Resource Management</option>
+                    </optgroup>
+
+                    <optgroup label="College of Education">
+                        <option value="Bachelor of Secondary Education major in English">Bachelor of Secondary Education major in English</option>
+                        <option value="Bachelor of Secondary Education major in Math">Bachelor of Secondary Education major in Math</option>
+                        <option value="Bachelor of Secondary Education major in Science (Boni Campus)">Bachelor of Secondary Education major in Science (Boni Campus)</option>
+                        <option value="Bachelor of Secondary Education major in Social Studies">Bachelor of Secondary Education major in Social Studies</option>
+                        <option value="Bachelor of Secondary Education major in Filipino">Bachelor of Secondary Education major in Filipino</option>
+                        <option value="Bachelor of Technical-Vocational Teacher Education major in Animation">Bachelor of Technical-Vocational Teacher Education major in Animation</option>
+                        <option value="Bachelor of Technical-Vocational Teacher Education major in Computer Hardware Servicing">Bachelor of Technical-Vocational Teacher Education major in Computer Hardware Servicing</option>
+                        <option value="Bachelor of Technical-Vocational Teacher Education major in Visual Graphic Design">Bachelor of Technical-Vocational Teacher Education major in Visual Graphic Design</option>
+                        <option value="Bachelor of Technical-Vocational Teacher Education major in Garments Fashion and Design">Bachelor of Technical-Vocational Teacher Education major in Garments Fashion and Design</option>
+                        <option value="Bachelor of Technical-Vocational Teacher Education major in Electronics Technology">Bachelor of Technical-Vocational Teacher Education major in Electronics Technology</option>
+                        <option value="Bachelor of Technical-Vocational Teacher Education major in Welding and Fabrications Technology">Bachelor of Technical-Vocational Teacher Education major in Welding and Fabrications Technology</option>
+                    </optgroup>
+
+                    <optgroup label="College of Arts and Sciences">
+                        <option value="Bachelor of Science in Psychology">Bachelor of Science in Psychology</option>
+                        <option value="Bachelor of Arts in Political Science">Bachelor of Arts in Political Science</option>
+                        <option value="Bachelor of Science in Statistics (Boni Campus)">Bachelor of Science in Statistics (Boni Campus)</option>
+                        <option value="Bachelor of Science in Biology (Boni Campus)">Bachelor of Science in Biology (Boni Campus)</option>
+                        <option value="Bachelor of Science in Astronomy">Bachelor of Science in Astronomy</option>
+                    </optgroup>
+
+                    <optgroup label="Institute of Human Kinetics">
+                        <option value="Bachelor of Science in Physical Education (Boni Campus)">Bachelor of Science in Physical Education (Boni Campus)</option>
+                    </optgroup>
+                </select>
+
+                <button type="submit" class="btn btn-gold btn-full">
+                    SAVE CHANGES
+                </button>
+
+            </form>
+
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-content">
+
+            <div class="footer-logo">
+                <img
+                    src="assets/images/university-logo.jpg"
+                    alt="RTU University Logo"
+                >
+            </div>
+
+            <h2>RTU PASIG <span>CAMPUS CONCERT</span></h2>
+
+            <p>Music. Unity. Unforgettable Memories.</p>
+
+            <p class="copyright">
+                © 2026 Rizal Technological University. All Rights Reserved.
+            </p>
+
+            <a href="#admin" class="admin-footer-link">
+                Administrator Portal
+            </a>
+
+        </div>
+    </footer>
+
+</body>
+</html>
